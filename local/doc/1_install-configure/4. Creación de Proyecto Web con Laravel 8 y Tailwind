@@ -1,0 +1,64 @@
+Creación de Proyecto Web con Laravel 8 y Tailwind CSS
+
+En este curso, vamos a abordar un proyecto con una jerarquía de tablas para poner a prueba todos los conceptos aprendidos. Nos apoyaremos en Laravel 8 y Tailwind para desarrollar un sitio web con funcionalidades integradas y diseño responsivo. 
+
+ Desde un menú organizado hasta componentes reutilizables, cada aspecto del proyecto nos llevará a dominar Laravel 8 de manera efectiva.
+
+¿Cómo estructuramos nuestro proyecto?
+La estructura principal del proyecto girará en torno a un listado de cursos, cada uno asociado a una categoría y autor. A continuación, los elementos clave a implementar:
+
+- Listados: Tendremos un listado de cursos visibles en la página principal.
+
+- Detalles del curso: Cada curso contará con un detalle que incluye imágenes, títulos, contenido, y el autor.
+
+- Interfaz de usuario: La navegación incluirá funcionalidades de login y registro, gracias a la integración con Jetstream.
+
+
+¿Qué rol juegan los componentes en Laravel 8?
+Un punto central de este proyecto son los componentes. Laravel 8 nos permite crear componentes reutilizables que facilitan el mantenimiento y la actualización del diseño. Los componentes se consultan directamente a la base de datos, permitiendo que cualquier cambio se refleje en toda la aplicación sin necesidad de modificar múltiples archivos.
+
+Reutilización: El mismo diseño puede ser aplicado en diferentes partes del proyecto, ahorrando tiempo y esfuerzo.
+
+Consulta a la base de datos: Cada vez que se llama un componente desde la página, se ejecuta una consulta para llenar la información de manera dinámica.
+
+¿Por qué evitar copiar y pegar código?
+La filosofía detrás de este curso es evitar el copiado de código sin procesar. Laravel 8 está diseñado para fomentar la creación de componentes globales que se pueden reutilizar en distintos contextos. Este enfoque no solo optimiza nuestro flujo de trabajo, sino que también fomenta un código limpio y mantenible.
+
+- Desarrollo ágil: Crea componentes pequeños y empieza a reutilizarlos para acelerar el desarrollo.
+
+- Código limpio: Minimiza las líneas de código y mantiene la consistencia en todo el proyecto.
+Con esta metodología, no solo aprenderás Laravel 8, sino que también te prepararás para enfrentar desafíos de desarrollo web con confianza y creatividad. ¡Sigue adelante y descubre el poder de las tecnologías modernas en tu camino hacia el dominio del desarrollo web!
+
+
+
+Requisitos para Desarrollo
+	Dentro de nuestro entorno de trabajo lo que necesitamos es tener instalado PHP
+
+Si queremos trabajar con versiones anteriores debemos de tener instalado la version 7.3 bamos a probar con versiones futuras y verificar si nos permite trabajar con laravel 8 utilizando PHP 8.5
+
+- PHP 
+- composer (Comandos en la terminal)
+- Nuestro acceso a Bd es con MariaDB previamente configurado 
+	TODO:(Verificar en WSL - Proceso)
+- Un servidor Web para procesamitno de PHP
+	Apache o Nginx
+
+
+
+
+
+
+Refrencias:
+	
+Componentes de Laravel
+	https://laravel.com/docs/8.x/blade#components
+
+TailwindCSS
+	https://tailwindcss.com/plus/ui-blocks
+
+Laragon con Windows y Uso de Node
+	https://www.youtube.com/watch?v=fGDUuPkKpq0
+
+Jetstream
+	https://github.com/nascent-africa/jetstrap
+

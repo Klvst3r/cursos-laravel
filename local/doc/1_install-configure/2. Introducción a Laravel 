@@ -1,0 +1,176 @@
+Laravel 6
+Es la version LTS con soporte a largo plazo,
+
+Introduccion de laravel 6 tiene bases
+Ciclo de vida, 
+Estructura de carpetas, 
+Rutas y controladores, 
+seguridad
+Bases de datos 
+Testing
+
+Laravel 6
+
+¿Qué es LTS?
+
+El soporte a largo plazo (en inglés, Long Term Support, abreviadamente, LTS) es un término informático usado para nombrar versiones o ediciones especiales de software diseñadas para tener soportes durante un período más largo que el normal. Se aplica particularmente a los proyectos de software de código abierto, como Linux. En el ámbito de los sistemas basados en este núcleo, el término se usa en algunas versiones de distribuciones como Debian o Ubuntu, entre otras
+
+
+
+Servira para las impleentaciones de las nuevas tecnologias
+
+Requisitos
+Laravel 6 
+	PHP>= 7.2.5
+
+Laravel 7
+	PHP >=7.2.5
+
+Laravel 8
+	PHP >=7.3
+
+
+Instalacion de Laravel
+	$ composer create-project -prefer-dist larave/laravel dir "6.*"
+
+	$ composer create-project -prefer-dist larave/laravel dir "7.*"
+
+Para la version 8
+ 	$ composer create-project -prefer-dist larave/laravel dir "8.*"
+
+		
+	$ composer create-project -prefer-dist larave/laravel tu_carpeta "8.*"
+
+
+Cursos Laravel
+
+	
+	$ composer create-project --prefer-dist laravel/laravel cursos-laravel "8.*"
+
+	Proyecto de Laravel para plataforma de Cursos con Inertia.js + Vue
+
+Como hay incompatibilidad por que al 2026 tengo la version 8.5.1 trabajaremos con la version 12 y vamos a ir adaptando, a la nueva plataforma, definitivamente le decimos adios a laravel 8
+
+Por ello el comando seria:
+
+
+	composer create-project laravel/laravel nombre-de-tu-proyecto
+
+Proyecto Libros
+
+	$ composer create-project laravel/laravel cursos-laravel
+
+
+
+¿Por qué este comando y no el anterior?
+
+    Detección Automática: Al no especificar "8.*", Composer analizará tu versión de PHP (8.5) y determinará que Laravel 12 es la mejor opción disponible.
+
+    Sin errores de sintaxis: Aquí usamos el nombre del paquete laravel/laravel sin parámetros extra que puedan causar el error de la opción -p que tuviste antes.
+
+    Estructura Limpia: Te instalará la nueva estructura de directorios optimizada.
+
+Pasos recomendados post-instalación
+
+Dado que trabajas con un stack moderno (Vue.js + Inertia), una vez que termine de crearse la carpeta y entres en ella (cd nombre-de-tu-proyecto), te sugiero instalar el "Starter Kit" oficial que ya configura todo por ti:
+
+    Instalar Laravel Breeze (el estándar actual):
+    Bash
+
+    $ composer require laravel/breeze --dev
+
+    Configurar Vue e Inertia:
+    Bash
+
+    $ php artisan breeze:install vue
+
+    (Aquí te preguntará si quieres soporte para SSR o TypeScript; puedes elegir lo que prefieras según tu proyecto de portafolio).
+
+    Compilar los activos con Vite:
+    Como ya no se usa Webpack/Laravel Mix, ahora usas Vite:
+    Bash
+
+	    $ npm install
+	    $ npm run dev
+
+Diferencia de flujo de trabajo
+
+A diferencia de Laravel 8, donde a veces el comando npm run watch era lento, con Vite en Laravel 12 notarás que los cambios en tus componentes de Vue se reflejan casi instantáneamente en el navegador.
+
+
+
+
+
+Ejemplos
+------
+
+composer create-project --prefer-dist laravel/laravel blog "6.*"
+composer create-project --prefer-dist laravel/laravel test "6.*"
+composer create-project --prefer-dist laravel/laravel blog "7.*"
+composer create-project --prefer-dist laravel/laravel blog
+
+
+	Ej Proyecto
+		$ composer create-project -prefer-dist larave/laravel cursos-laravel "8.*"
+
+
+
+
+Proyecto Real
+
+	$ composer create-project laravel/laravel cursos-laravel
+
+
+
+Ya que a la fecha de 2026 si dejamos sin indicación de referencia de version instalara la ultima version que a la fecha es la version 12
+
+Aca dir hace referencia al nombre del proyecto lo que hay que sustituir por el nombre del proyecto real
+
+El proyecto ayudara a enteder como funciona la tecnologia de laravel 8
+
+Importante para que en versiones futuras necesitamos aprender desde cero.
+
+Laravel 6 (Long Term Support)
+
+Referencia
+
+	https://www.youtube.com/watch?v=qbCqaIGlCHI
+
+
+
+laravel 6 era la version LTS, la version 8 podria ser tambien la version LTS, pero vamos a utilizar la version actual 12.
+
+Para este curso veremos
+
+- Ciclo de Vida
+- Estructura de Carpeta
+- Rutas y Controladores
+- Seguridad
+- Base de Daos
+- Testing
+
+
+Requisitos.
+Laravel > 8.2
+
+Composer
+
+
+	Instalar Composer
+
+
+Se instala el proyecto
+
+Proyecto
+	Entender como funciona Laravel, para trabajar con versiones de manera de introducción.
+
+Enlace
+
+	La idea es poner en practica los conocimientos para el desarrollo  web.
+
+
+
+ 
+
+
+

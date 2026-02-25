@@ -1,0 +1,191 @@
+5. Construtendo el proyecto
+
+	Pasos iniciales
+
+		laravel new j-livewire-8 --jet 
+
+	Para nuestro caso hicimos 
+			 create-project laravel/laravel laravel-app
+  			 cd laravel-app\nchmod -R 775 storage bootstrap/cache
+  			 nano .env
+  			 php artisan key:generate
+  			 php artisan migrate
+  			 nano .env
+
+Instalacion de Jetstream necesario para estre proyecto
+
+	$ composer require laravel/jetstream
+
+Como estamos utilizando el parametro queremos utilizar livewire (0)
+	Pregunta el sistema de equipos que usa esta tecnologia
+		No
+
+	Quiero aprender livewire
+
+Esto hace una instalación comun la que conocemos de toda la vida, se conecta a internet y descarga lo necesario para instanciar nuestro proyecto.
+
+Necesitamos conectar con el editor con la carpeta.
+
+code . (estando en el directorio del proyecto) 
+
+
+
+
+
+
+Instalamos livewire
+
+	$ php artisan jetstream:install livewire
+
+
+Instalamos y correnmos las dependencias
+
+	$ npm install && npm run dev
+
+
+
+Resumen:
+------
+
+Para poder utilizar el comando Laravel new tienes que tener instalado el CLI de Laravel en la computadora. Si este no es tu caso, y instalas todo por la consola de Linux o WSL, utilizas la instalación estándar con Composer.
+
+
+	$ composer create-project --prefer-dist laravel/laravel laravel-8 && cd laravel-8
+Después instalamos Jetstream
+
+
+	$ composer require laravel/jetstream
+Y al final, utilizamos los comandos de artisan para descargar livewire
+
+
+	$ php artisan jetstream:install livewire
+Para finalizar corremos los comandos npm y hacemos un migrate a la base de datos que hemos creado para el proyecto y especificado en el archivo .env
+
+
+	$ npm install && npm run dev
+
+	$ php artisan migrate
+
+
+
+
+
+
+
+
+Creación de la estructura de tablas  (Modelos despues del proceso de construccion del prouyecto)
+------------
+Empezamos con los modelos y los factories
+
+	$ php artisan make:model Category -mf
+
+Lo que se crea es:
+El modelo Category, 
+	app/Models/Category.php
+el factory: 
+	database/factories/CategoryFactory.php
+La moigracion:
+	database/migrations/2026_02_25_011019_create_categories_table.php
+
+
+
+Vamos a crear ahora el modelo de Cursos
+
+	$ php artisan make:model Course -mf
+
+   INFO  Model [app/Models/Course.php] created successfully.  
+
+   INFO  Factory [database/factories/CourseFactory.php] created successfully.  
+
+   INFO  Migration [database/migrations/2026_02_25_011231_create_courses_table.php] created successfully.  
+
+
+Le llamamos migracion o tabla por que en la bd permite crear l atabla en la BD, pero estamos creando un modelo, la migracion y el factory al mismo tiempo.
+
+
+Finalemnte el Post
+
+php artisan make:model Post -mf
+
+   INFO  Model [app/Models/Post.php] created successfully.  
+
+   INFO  Factory [database/factories/PostFactory.php] created successfully.  
+
+   INFO  Migration [database/migrations/2026_02_25_011404_create_posts_table.php] created successfully.  
+
+
+La construccion se hace de manera gerarquica
+
+Una Categoria, tiene varios cursos, un post tiene varios post o lecciones.
+
+Logramos hacer s¿es crear dentro de los modelos, la categoria, los cursos y los post
+
+A nivel de Bd creamos los factories Category, Courses y Post,
+
+Dentro de las migraicones tenemos la nuevas tablas
+
+Categorias, cursos y posts
+
+Vamos a hacer una configuracion, ahora debemos configurar las migraciones:
+
+Para ello tenemos, que modificar las migraicones de acuerdo a las necesidades especificas de nuestras tablas
+
+La refencias estan en las migraciones.
+
+
+
+Otra forma de crear las llaves foráneas es: $table->foreignId('user_id')->constrained()
+
+
+
+
+Para nuestro usuario podremos configurarlo con Tinker:
+
+Efectivamente tienen un login: 127.0.0.1:8000/login pero la tabla esta vacia, ejecute el comando:
+
+
+php artisan migrate
+pero no crea un usuario dentro de la tabla users Pero podemos ejecutar
+
+
+php artisan tinker
+Despues saldra algo como una shell interactiva, entonces ponemos
+
+
+\App\Models\User::create([‘name’=>‘admin’,‘email’=>‘admin@admin.com’,‘password’=> bcrypt(‘password’)]);
+Listo, tendremos un usuario dentro de laravel para probar
+
+
+Relaciones entre tablas
+-----------------------
+
+
+
+definir las relaciones dentro de nuestras migraciones es la siguiente:
+
+
+$table->foreignId('user_id')->constrained();
+$table->foreignId('category_id')->constrained();
+Solo basta con escribir eso y laravel ya sabe a que tabla nos referimos. :)
+
+
+
+Despues de configurar las migraciones, las tablas que se utilizaran 
+
+Una categoria tiene un nombre, un curso va a tener nombre slug, imagen y descripcipón y su respectiva relacion con otras tablas.
+
+La configuracion del psot tiene un nombre y un campo para saber si un campo es gratis o no.
+
+
+
+
+
+Refrencias:
+
+Buena clase, por aquí les dejo un link de buenas practicas en la creación de elementos en Laravel de esta forma van creando un estándar, y para el orden en proyectos grandes funciona muy bien: 
+
+https://github.com/alexeymezenin/laravel-best-practices/blob/master/spanish.md
+
+
+
+

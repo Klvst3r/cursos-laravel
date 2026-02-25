@@ -1,0 +1,47 @@
+Laravel 8
+Jetstreeam
+Livewire + Blade - Inertia.js + Vue
+
+
+Livewire con Blade
+
+Jetstream componente con sistema de autenticación
+Laravel 8 mejora de laravel 7 que incluye jetstream
+
+Podemos Utilizar Blade o Inertia
+
+Dos caminos
+
+- Livewire con el motro de plantillas blade con el motor de plantillas con el framework TailwindCss
+
+Vamos a cosntruir un proyectod con una serie de publicaciones en forma de cursos con PHP
+
+Vamos a diseñar estructurar y trabajar con los componentes que el cliente ha solicitado.
+
+
+El proyecto sera
+
+Livewire + Blade o Inertia.js + Vue
+
+En este proyecto utilizamos laravel 8, pero tiene un componente Jetstream, permitira un sistema de autenticacion profesional
+
+Cuando se instala decidir un camino o el segundo utilizando blade o componentes, la forma de como vamos a estructurar los caminos..
+
+Utilizar el motor de liwire,
+
+Bootstrap, utilizamos el componente Framework TailwindCSS.
+
+Proyeto:
+
+Plataforma de Cursos 
+    Blog 
+
+
+Laravel es la mejora escrito en PHP, al instalarse, nos dedicaremos en diseñar y estructurar.
+
+Los componentes seran parte del Frontend
+
+
+
+
+

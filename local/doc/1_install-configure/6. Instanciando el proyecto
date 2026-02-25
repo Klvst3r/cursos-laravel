@@ -1,0 +1,66 @@
+6. Instanciando el proyecto
+
+	Para instanciar el proyecto debemos clonarlos del repositorio y accesar al proyecto
+
+	$ git clone repo.git
+
+Accesamos a la carpeta
+	cd <project>
+
+Descargamos las dependencias
+
+	$ composer update
+	$ composer install
+
+Instalacmos las dependencias
+	$ npm update
+	$ npm install
+
+Compilamos los componentes
+	$ npm run dev
+	$ npm run build
+
+
+Creamos el archivo de variables de entorno
+	cp .env.example .env
+
+editamos
+	$ nano .env
+
+Configuramos la conexion
+
+	vairbales de mysql
+
+en terminal creamos nuestra llave del proyecto
+	php artisan key:generate
+
+corremos las migraicones y seeders
+	php artisan migrate --seed
+
+
+levantamos el servicio utilizando el ppuerto elegido
+	php artisan serve --port=8000
+
+Algo a tomar en cuenta es que cuando reinstalamos jetsstream
+	composer require laravel/jetstream
+
+Se descargan los paquetes necesarios para trabajar con el proyecto
+
+y cuando ejecutamos
+	php artisan jetstream:install livewire
+Se actualiza el archivo .composer.json para cargar los pauetes y componentes de livewire, se reconstruye el el entorno de desarrollo creando los archivos:
+
+	public/build/manifest.json
+
+Los assets CSS dentro de
+	public/build/assets/app-DwZENJxM.css
+	public/build/assets/app-CKl8NZMC.js
+
+Indicandonos que se han agregado nuevas migraciones al aBd se desamos podemos volver a correr que reconstruira el la base de datos del proyecto con las nuevas especificaciones, para nuestro caso no tenemos modificaciones, por lo que podrermos negar esta opcion.
+
+
+Ahora podremos pasar a lo ssiguiente:
+
+
+
+

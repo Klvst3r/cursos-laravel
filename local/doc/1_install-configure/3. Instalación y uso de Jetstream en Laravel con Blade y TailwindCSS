@@ -1,0 +1,204 @@
+Instalación y uso de Jetstream en Laravel con blade y TailwindCSS
+
+La navedad con LAravel 8 es Jetstream, es un componente
+
+Es la manera de contar en nuestro sistema con los componentes de Login, registro y todo lo que gira al rededor.
+
+Laravel, inicialmente no tiene nada adicional, pero con Jetstream y de inmediato tendremos el sistema dr egistros verificacion de usuarios y login.
+
+Esta es la nueva tecnologia a aprender.
+
+Jetstrea,
+Livewire + Blade | Inertia.js + Vue
+	TailwindCSS
+
+Existen dos caminos
+
+El primero es Livewire + Motor de plantilla Blade de Laravel
+
+El segundo camino es la parte mas moderna
+Mostrar una vista escrita en vue, en el futuro inmediato siguiente.
+
+Con esto nosotros podremos decir que nuestro proyecto sera
+
+Laravel-Livewire
+
+Proyecto de Laravel con Jetstrean con El motor de Plantillas Blade y TailwindCSS
+
+El bloque de CSS ya no sera con Boostrap
+
+Con bootstrap teniamos pensado que e slo que habia que hacer y personalizar los componentes o elementos de CSS lo que implicaba trabajo adicional.
+
+Con TailwindCSS permite implementar CSS de forma facilt con TailwindCSS
+
+Blade es el motro de plantillas
+
+
+Instalación de Laravel Livewire en Version 8
+
+Utilizando los comandos
+	$ laravel new laravel-8 --jet
+
+	$ composer require laravel/jetstream
+
+Instalara laravel y el nuevo componente, podremos instalar laravel sin el parametro --jet y podemos utilizar la segunda linea
+
+Son las dos formas de instalar laravel con el componente Jetstream
+
+La idea es no reinventar la rueda, la idea no es limiatr el aprendizaje o cratividad.
+
+Al vender un proyecto es utilizar todo lo que existe en internet para construir algo rapido y cobrar el dinero rapido.
+
+La idea no es crear desde cero, donde utilizaremos mas tiempo, si creamos nuestros componentes de inicio y rehistro y crear cada una de las cosa no tardaremos mas.
+
+En cambio si istalamo jetstream en laravel con el motro de plantillas y las pnatillas TwilwindCSS en menos tiempo para poder terminar un proyecto de manera efectiva.
+
+El objetivo deaprendizaje es ir rapido si queremos aprender si podemos ir a construir nuestros propios compoonentes
+
+En versiones con Laravel 5 y 6 utilizabamos:
+
+De acuerdo a la explicacion del profesor, creo que el sistema jetstream era lo que antiguamente instalabamos como la estrutura de autenticacion de usuario asi:
+
+
+php artisan ui:auth
+
+php artisan ui vue --auth
+
+php artisan ui bootstrap --auth
+
+php artisan ui react --auth
+
+
+Pero a partir de la versión 8 ya no es necesarios, nos vamos por el camino de jetstream par ael sistema de autenticación de usuarios.
+
+
+Laravel Jetstream tiene en versiones futuras a partir de la version 9 el uso de componentes como Breeze optimizado con vigte y Laravel Mix en deshuso par la version 11 y 12 ya que se utiliza Vite para compilar los componentes CSS.
+
+
+aunque se puede utilizar Jetstream con Boostrap tambien hay un camino para los estilos CSS, aunque puede ser mas tardado la curva de aprendizaje.
+
+
+Despues de ello vamos a crear un modelo
+	$ php artisan make:model Model -mf
+
+
+Ejemplos:
+	$ composer create-project --prefer-dist laravel/laravel intro-laravel8
+
+Instalamos Jetstream
+
+
+	$ composer require laravel/jetstream
+
+Instalamos y corremos las dependencias
+
+
+	$ npm install && npm run dev
+
+
+
+También podría servir:
+
+	$ composer require 
+	$ livewire/livewire composer 
+	$ require laravel/jetstream
+
+
+Recomendaria en el ultimo paso utilizar:
+
+
+	$ npm update && npm install && npm run dev
+
+
+Creando proyecto una se tiene instalado laravel en el equipo
+
+
+	$ laravel new j-livewire-8 --jet
+
+
+
+Instalacion de Jetstream necesario para estre proyecto
+
+	$ composer require laravel/jetstream
+
+Instalamos livewire
+
+	$ php artisan jetstream:install livewire
+
+
+Instalamos y correnmos las dependencias
+
+	$ npm install && npm run dev
+
+
+También podría servir:
+
+	$ composer require livewire/livewire composer require laravel/jetstream
+
+Recomendaria en el ultimo paso utilizar:
+
+
+	$ npm update && npm install && npm run dev
+
+
+Creando proyecto una se tiene instalado laravel en el equipo
+
+
+	laravel new j-livewire-8 --jet
+Seleccionamos 0 para livewire
+
+
+Despues de esto creamois los modelos
+
+
+Creando modelo de categorías, cursos y posts
+
+
+	$ php artisan make:model Category -mf
+
+
+	$ php artisan make:model Course -mf
+
+	$ php artisan make:model Post -mf
+
+
+En nuestro ejemplo lo haremos con un aconfiguraicon inicial.
+
+Para nuestro proyecto crearemos las estructuras de varias tablas:
+
+	Instalación
+		$ laravel new project --jet
+
+		$ php artisan make:model Model -mf
+
+Creación de diferentes modelos:
+	
+
+
+
+
+
+
+
+Referencias:
+	https://jetstream.laravel.com/introduction.html
+
+El estado de CSS y sus frameworks
+	https://2020.stateofcss.com/en-US/technologies/css-frameworks/
+
+Documentación de TailwindCSS
+	https://tailwindcss.com/docs/installation/using-vite
+
+TailwindCSS ver 5.x
+	https://jetstream.laravel.com/introduction.html
+
+Para referencia podemos recurrir a documentación de versiones Legacy
+	https://github.com/laravel/jetstream-docs/tree/2.x
+	https://github.com/laravel/jetstream-docs/blob/2.x/introduction.md
+
+Jetstream + Bootstrap
+	https://github.com/nascent-africa/jetstrap
+
+
+
+
